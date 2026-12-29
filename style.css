@@ -64,7 +64,7 @@ a {
 }
 
 .brand {
-  font: 800 1.4rem "Outfit", sans-serif;
+  font: 800 1.4rem "Inter", sans-serif;
   letter-spacing: .5px
 }
 
@@ -284,7 +284,7 @@ a {
   margin-top: 7px
 }
 
-/* CARD SURFACES: shared glass background and border */
+/* CARD SURFACES*/
 .glass,
 .skill-card,
 .project-card,
@@ -331,7 +331,7 @@ a {
   font-size: .8rem
 }
 
-/* SKILLS: responsive technology card grid */
+/* SKILLS*/
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -377,7 +377,7 @@ a {
   margin-top: 2px
 }
 
-/* PROJECT CARDS: preview artwork, descriptions and links */
+/* PROJECT CARDs */
 
 
 .project-card {
@@ -558,110 +558,7 @@ a {
 
 }
 
-/* CERTIFICATES: course and workshop cards */
-/* .cert-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px
-}
-
-.cert-card {
-  padding: 20px;
-  border-radius: 18px;
-  display: flex;
-  gap: 14px;
-  transition: .25s
-}
-
-.cert-mark {
-  width: 40px;
-  height: 40px;
-  flex: none;
-  border-radius: 12px;
-  background: linear-gradient(140deg, #3c4f9c, #8b5db6);
-  display: grid;
-  place-items: center;
-  font-weight: 800
-}
-
-.cert-card h3 {
-  font: 600 .9rem "Space Grotesk";
-  line-height: 1.35
-}
-
-.cert-card p {
-  font-size: .7rem;
-  color: var(--muted);
-  margin: 7px 0
-}
-
-.cert-card small {
-  font-size: .65rem;
-  color: #9ba6ff
-} */
-
-/* .cert-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
-}
-
-.cert-card {
-  padding: 20px;
-  border-radius: 18px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  transition: .25s;
-}
-
-.cert-card > div:last-of-type {
-  flex: 1;
-  min-width: 0;
-}
-
-.cert-mark {
-  width: 40px;
-  height: 40px;
-  flex: none;
-  border-radius: 12px;
-  background: linear-gradient(140deg, #3c4f9c, #8b5db6);
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-}
-
-.cert-card h3 {
-  font: 600 .9rem "Space Grotesk";
-  line-height: 1.35;
-}
-
-.cert-card p {
-  font-size: .7rem;
-  color: var(--muted);
-  margin: 7px 0;
-}
-
-.cert-card small {
-  display: block;
-  font-size: .65rem;
-  color: #9ba6ff;
-}
-
-.cert-link {
-  flex-basis: 100%;
-  font-size: .75rem;
-  font-weight: 600;
-  color: #9ba6ff;
-  text-decoration: none;
-  margin-top: 3px;
-}
-
-.cert-link:hover {
-  color: #fff;
-  text-decoration: underline;
-}  */
-
+/* CERTIFICATE */
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -745,7 +642,7 @@ a {
   border: 1px solid #667bff66;
   border-radius: 26px;
   padding: 55px 20px;
-  background: radial-gradient(ellipse at 50% 0%, #d2396799, transparent 65%), #12152c
+  background: radial-gradient(ellipse at 50% 0%, #23354799, transparent 65%), #12152c
 }
 
 .contact-panel h2 {
@@ -1238,11 +1135,6 @@ body.light-theme .float-note {
   position: relative
 }
 
-
-
-
-
-
 .say-hello {
   max-width: 720px;
   margin: 72px auto 0
@@ -1576,10 +1468,6 @@ body.light-theme .btn.secondary {
 }
 
 /* Auto-scroll rail: avoid mandatory snap fighting the continuous animation. */
-
-
-
-
 
 
 /* Seamless, reference-matched project marquee */

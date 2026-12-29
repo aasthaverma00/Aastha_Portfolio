@@ -1,13 +1,13 @@
-/* AASTHA VERMA PORTFOLIO — JAVASCRIPT
-   Each feature starts with a comment describing what that block controls. */
 /* MOBILE NAVBAR: open and close the navigation menu */
 const menuToggle = document.getElementById('menuToggle');
 const nav = document.getElementById('nav');
+
 menuToggle.addEventListener('click', () => {
   const opened = nav.classList.toggle('open');
   menuToggle.setAttribute('aria-expanded', opened);
   menuToggle.textContent = opened ? '×' : '☰';
 });
+
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open');
   menuToggle.setAttribute('aria-expanded', 'false');
