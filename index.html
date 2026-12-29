@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080812">
+  <meta name="description" content="Aastha Verma, BCA student and aspiring web developer. Explore my skills, projects and certificates.">
+  <title>Aastha Verma | BCA Student & Aspiring Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+  rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- BACKGROUND: decorative star canvas, drawn by script.js -->
+
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- NAVBAR -->
+
+  <header class="site-header">
+    <a class="brand" href="#home"><span>&lt;</span>Aastha<span>/&gt;</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+      <a class="resume-link" href="https://in.linkedin.com/in/aastha-verma30" target="_blank"
+        rel="noreferrer">Resume</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme"
+      title="Switch theme"><span id="themeIcon">☼</span></button>
+  </header>
+
+  <!-- MAIN CONTENT: all portfolio sections are placed inside main -->
+  <main>
+    <!-- HOME-->
+
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> BCA STUDENT · ASPIRING SOFTWARE DEVELOPER</p>
+        <p class="greeting"><span id="greetingText">Hello, I'm</span></p>
+        <h1 class="hero-name">Aastha Verma</h1>
+        <h2 class="hero-tagline">Exploring technology. <span>Creating with purpose. </span></h2>
+        <p class="hero-text">I'm an aspiring software developer with a foundation in Java, Python, C and web
+          technologies. I enjoy working on projects, strengthening my programming skills, and understanding how
+          technology can solve real-world problems. My focus is on continuous learning and building meaningful digital
+          solutions.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a
+            class="btn secondary" href="#contact">Let's connect</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="photo-card"><img src="images/profile.jpeg" alt="Aastha Verma"></div>
+        <div class="float-note note-one">✦ Always learning</div>
+        <div class="float-note note-two">⌘ Building with code</div>
+      </div>
+    </section>
+
+    <!--ABOUT-->
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2>About <span>Me</span></h2>
+        <p>Curious mind. Practical approach. Always evolving.</p>
+      </div>
+      <div class="about-panel glass">
+        <p>I'm Aastha, a BCA student with an interest in software development, programming and technology. I enjoy
+          learning through hands-on projects, exploring new technologies, and strengthening my problem-solving skills.
+
+          My goal is to build a strong technical foundation, develop practical solutions, and gain real-world experience
+          while growing as a software developer.</p>
+        <div class="about-points">
+          <div><b>01</b><span>Learn by doing</span></div>
+          <div><b>02</b><span>Build & experiment</span></div>
+          <div><b>03</b><span>Grow continuously</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS-->
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills & <span>technologies</span></h2>
+        <p>Tools and languages I'm learning and working with.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-icon">5</span>
+          <div>
+            <h3>HTML</h3>
+            <p>Page structure</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">#</span>
+          <div>
+            <h3>CSS</h3>
+            <p>Styling and animation</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">JS</span>
+          <div>
+            <h3>JavaScript</h3>
+            <p>Interactive logic</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">B</span>
+          <div>
+            <h3>Bootstrap</h3>
+            <p>Responsive layouts</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">Py</span>
+          <div>
+            <h3>Python</h3>
+            <p>Programming</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">J</span>
+          <div>
+            <h3>Java</h3>
+            <p>Programming</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">C</span>
+          <div>
+            <h3>C</h3>
+            <p>Programming fundamentals</p>
+          </div>
+        </article>
+        <article class="skill-card"><span class="skill-icon">GH</span>
+          <div>
+            <h3>Git & GitHub</h3>
+            <p>Version control</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS-->
+    <section class="section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects I've <span>built</span></h2>
+        <p>A few projects from my learning journey.</p>
+      </div>
+      <div class="project-marquee" id="projectMarquee">
+        <div class="project-run" id="projectTrack">
+          <div class="project-group">
+            <article class="project-card">
+              <div class="project-preview preview-password"><span class="preview-label">PASSWORD GENERATOR</span>
+                <div class="mock-window"><i></i><i></i><i></i><b>••••••••••••</b><small>Generate secure password</small>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>Random Password Generator</h3>
+                <p>A customizable tool to create strong passwords quickly, with a clean interface and useful options.
+                </p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-links"><a href="https://aasthaverma00.github.io/Password-Generator-/"
+                    target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                  <a href="https://github.com/aasthaverma00/Password-Generator-" target="_blank" rel="noreferrer">Source
+                    code ↗</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview preview-snake"><span class="preview-label">SNAKE GAME</span>
+                <div class="snake-board"><span>● ● ●</span><b>＋</b></div>
+              </div>
+              <div class="project-info">
+                <h3>Snake Game</h3>
+                <p>A classic Snake Game with score tracking, sound effects, and multiple controls.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-links">
+                  <a href="https://aasthaverma00.github.io/snake-game/" target="_blank" rel="noopener noreferrer">Live
+                    Demo ↗</a>
+                  <a href="https://github.com/aasthaverma00/snake-game" target="_blank" rel="noreferrer">Source code
+                    ↗</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview preview-quiz"><span class="preview-label">QUICK QUIZ</span>
+                <div class="quiz-box"><b>What do you want to learn?</b><i>○ HTML</i><i>○ CSS</i><i>○ JavaScript</i>
+                </div>
+              </div>
+              <div class="project-info">
+                <h3>Quiz Game</h3>
+                <p>An interactive 15-question quiz with answer feedback, score calculation, and responsive design.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-links">
+                  <a href="https://aasthaverma00.github.io/Quiz-game/" target="_blank" rel="noopener noreferrer">Live
+                    Demo ↗</a>
+                  <a href="https://github.com/aasthaverma00/Quiz-game" target="_blank" rel="noreferrer">Source code
+                    ↗</a>
+                </div>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-preview preview-travel"><span class="preview-label">SAFARNAMA</span>
+                <div class="travel-title">Explore the world,<br><strong>one journey at a time.</strong></div>
+                <div class="travel-pill">Discover destinations →</div>
+              </div>
+              <div class="project-info">
+                <h3>Safarnama — Explore the World</h3>
+                <p>A beginner-friendly travel website with popular destinations, travel search, booking options, and
+                  responsive design.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <div class="project-links">
+                  <a href="https://aasthaverma00.github.io/safarnama-travel-website/" target="_blank"
+                    rel="noopener noreferrer">Live Demo ↗</a>
+                  <a href="https://github.com/aasthaverma00/safarnama-travel-website" target="_blank"
+                    rel="noreferrer">Source code ↗</a>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="project-group project-group-copy" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES-->
+    <section class="section" id="certificates">
+      <div class="section-heading">
+        <p class="eyebrow">LEARNING MILESTONES</p>
+        <h2>Certificates & <span>learning</span></h2>
+        <p>Some of the courses and workshops I've completed.</p>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <div class="cert-mark">✦</div>
+          <div>
+            <h3>Basics of SPSS & Overview of Power BI Desktop</h3>
+            <p>Magadh Mahila College & The George Telegraph Training Institute</p><small>7 May 2025</small>
+            <a href="images/spss_certificate.jpg" target="_blank" rel="noopener noreferrer" class="cert-link">
+              View Certificate ↗
+            </a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <div class="cert-mark">AI</div>
+          <div>
+            <h3>AI Tools & ChatGPT Workshop</h3>
+            <p>be10x</p><small>December 14, 2025</small>
+            <a href="images/be10x.jpg" target="_blank" rel="noopener noreferrer" class="cert-link">
+              View Certificate ↗
+            </a>
+          </div>
+        </article>
+        <article class="cert-card">
+          <div class="cert-mark">✧</div>
+          <div>
+            <h3>YUVA AI For All</h3>
+            <p>TCS iON · Offered by IndiaAI</p><small>January 4, 2026</small>
+            <a href="images/tcs_iqn.jpg" target="_blank" rel="noopener noreferrer" class="cert-link">
+              View Certificate ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Have a project in mind?<span><br>Let's build it together.</span></h2>
+        <p>Tell me what you need, and I'll get back to you.</p>
+        <div class="contact-actions"><a class="btn primary" href="mailto:aasthavermar30@gmail.com">✉
+            aasthavermar30@gmail.com</a><a class="btn secondary" href="https://www.linkedin.com/in/aastha-verma30"
+            target="_blank" rel="noreferrer">In LinkedIn ↗</a></div>
+      </div>
+      <div class="say-hello">
+        <div class="section-heading">
+          <p class="eyebrow">DROP ME A MESSAGE</p>
+          <h2>Say <span>hello.</span></h2>
+          <p>Have an opportunity, an idea, or just want to talk? I'd love to hear from you.</p>
+        </div>
+        <form class="hello-form" id="helloForm">
+          <label for="visitorName">Your name</label><input id="visitorName" name="name" type="text"
+            placeholder="Your name" required>
+          <label for="visitorEmail">Your email</label><input id="visitorEmail" name="email" type="email"
+            placeholder="you@example.com" required>
+          <label for="visitorMessage">Message</label><textarea id="visitorMessage" name="message" rows="5"
+            placeholder="Tell me a little about it..." required></textarea>
+          <button class="btn primary" type="submit">Send message ✨</button>
+          <p id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER-->
+
+  <footer>Made with <span>♥</span> by Aastha Verma <small>© <span id="year"></span> · Built with HTML, CSS &
+      JavaScript</small></footer>
+
+  <!-- BACK TO TOP -->
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
